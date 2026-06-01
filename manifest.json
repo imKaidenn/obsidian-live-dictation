@@ -1,0 +1,9 @@
+{
+  "id": "live-dictation",
+  "name": "Live Dictation",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Speak to insert text at your cursor using the native Web Speech API. No audio is recorded or uploaded.",
+  "author": "Kaiden",
+  "isDesktopOnly": true
+}
